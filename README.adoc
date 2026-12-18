@@ -134,7 +134,7 @@ link:#readme-top[back to top]
 
 == Changelog
 
-See link:CHANGELOG.md[CHANGELOG.md] for release history.
+See https://desktop-tooling.github.io/docs/explorer-refresh-thumbcache/changelog/[docs site] (source: link:docs/modules/ROOT/pages/changelog.adoc[docs/modules/ROOT/pages/changelog.adoc]).
 
 link:#readme-top[back to top]
 

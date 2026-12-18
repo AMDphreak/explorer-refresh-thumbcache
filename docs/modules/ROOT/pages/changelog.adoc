@@ -1,0 +1,27 @@
+= Changelog
+:navtitle: Changelog
+:toclevels: 3
+
+All notable changes to this project are documented here.
+
+== 2026-11-15
+
+=== README contents list
+
+* The README contents list now sits under the header inside the expander.
+
+== 2026-09-07
+
+=== Antora product documentation
+
+* Added a continuously published Antora component for the Desktop Tooling docs hub.
+* Documented cache scope, Explorer restart behavior, and the available installers.
+* Linked the public README to the new component.
+
+== 2026-08-30
+
+=== Initial D/LDC release (`0.1.0`)
+
+* Windows Explorer context menu: refresh thumbnail cache for the current folder or full cache.
+* Per-user install via PowerShell script or Inno Setup installer.
+* Built with LDC (`-nogc`) on Windows x64.
